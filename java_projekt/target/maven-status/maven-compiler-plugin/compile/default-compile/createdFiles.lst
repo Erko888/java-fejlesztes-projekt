@@ -1,0 +1,9 @@
+com\unideb\inf\f1sponsors\controller\SponsorController.class
+com\unideb\inf\f1sponsors\data\repository\TeamRepository.class
+com\unideb\inf\f1sponsors\F1sponsorsApplication.class
+com\unideb\inf\f1sponsors\service\SponsorService.class
+com\unideb\inf\f1sponsors\controller\TeamController.class
+com\unideb\inf\f1sponsors\data\entity\SponsorEntity.class
+com\unideb\inf\f1sponsors\service\TeamService.class
+com\unideb\inf\f1sponsors\data\entity\TeamEntity.class
+com\unideb\inf\f1sponsors\data\repository\SponsorRepository.class
